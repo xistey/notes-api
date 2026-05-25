@@ -1,0 +1,9 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "RESTful notes API with Express and SQLite",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "dev": "node --watch src/index.js" },
+  "dependencies": { "express": "^4.21.0", "better-sqlite3": "^11.0.0", "cors": "^2.8.5" },
+  "license": "MIT"
+}
